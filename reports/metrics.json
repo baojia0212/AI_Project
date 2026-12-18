@@ -1,0 +1,7 @@
+{
+  "n_samples": 241,
+  "n_intents": 14,
+  "best_model": "Logistic Regression",
+  "test_accuracy": 0.8032786885245902,
+  "test_f1_macro": 0.7907802514945371
+}

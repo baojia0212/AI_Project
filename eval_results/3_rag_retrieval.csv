@@ -1,0 +1,3 @@
+retrieval,n_answerable,hit@1,hit@2,hit@4,MRR,unanswerable_rejected
+with BM<->EN glossary,17,0.8823529411764706,1.0,1.0,0.9411764705882353,0.2
+without glossary,17,0.8823529411764706,1.0,1.0,0.9411764705882353,0.2

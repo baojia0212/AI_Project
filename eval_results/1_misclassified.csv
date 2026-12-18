@@ -1,0 +1,26 @@
+text,true,predicted
+kalendar akademik,academic_calendar,academic_advisor
+visi dan misi,about_faculty,registration
+tentang pusat sains matematik,about_faculty,balik_kampung_bus
+call fakulti,contact,about_faculty
+bas ke hentian bas kampus,campus_shuttle,bus_to_town
+ada biasiswa tak,course_fee,programmes
+bus stop opposite library,balik_kampung_bus,library
+grab or taxi,bus_to_town,registration
+minggu ulangkaji,academic_calendar,registration
+who leads the faculty,dean,lecturers
+i'm done,goodbye,contact
+bus stop in front of library,balik_kampung_bus,library
+is there internship,course_structure,greeting
+cafeteria near faculty,cafeteria,contact
+how expensive is the programme,course_fee,course_structure
+where can i study,library,academic_calendar
+selamat tinggal,goodbye,greeting
+jurusan kat psm,programmes,about_faculty
+appreciate it,thanks,course_structure
+total credits to graduate,course_structure,balik_kampung_bus
+tunggu bas c10 kat mana,bus_to_town,balik_kampung_bus
+matric card,registration,course_structure
+prayer room,surau,course_structure
+kk3 bus stop,bus_to_town,balik_kampung_bus
+how to register courses,registration,programmes

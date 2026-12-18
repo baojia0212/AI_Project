@@ -1,0 +1,11 @@
+{
+  "splits": 5,
+  "repeats": 3,
+  "test_size": 0.25,
+  "external": "d:\\SEM 5\\psm-smart-hub\\faculty-chatbot\\data\\test_questions.csv",
+  "rag": "d:\\SEM 5\\psm-smart-hub\\faculty-chatbot\\data\\rag_test.csv",
+  "out": "eval_results",
+  "skip_rag": false,
+  "threshold_in_chatbot_py": 0.45,
+  "random_state": 42
+}

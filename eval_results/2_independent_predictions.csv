@@ -1,0 +1,44 @@
+text,intent,predicted,confidence,accepted,correct
+what courses does psm offer,programmes,programmes,0.446,False,True
+ada program master tak,programmes,programmes,0.352,False,True
+how many credit hours do i need to graduate,course_structure,course_structure,0.734,True,True
+subjek apa yang kena ambil sem 1,course_structure,course_structure,0.347,False,True
+when does semester start,academic_calendar,academic_calendar,0.896,True,True
+bila exam akhir,academic_calendar,academic_calendar,0.727,True,True
+how much is tuition per semester,course_fee,course_fee,0.775,True,True
+yuran sem pertama berapa,course_fee,course_fee,0.823,True,True
+who is the dean of PSM,dean,dean,0.857,True,True
+siapa dekan PSM,dean,dean,0.827,True,True
+is there anyone who teaches machine learning,lecturers,lecturers,0.683,True,True
+nak jumpa pensyarah statistik,lecturers,lecturers,0.681,True,True
+how do i find out who my PA is,academic_advisor,academic_advisor,0.932,True,True
+is there a free bus inside campus,campus_shuttle,campus_shuttle,0.756,True,True
+bas kampus pergi mana je,campus_shuttle,campus_shuttle,0.46,True,True
+how to go to kuantan city by bus,bus_to_town,bus_to_town,0.896,True,True
+nak ke bandar kuantan naik apa,bus_to_town,bus_to_town,0.78,True,True
+bus to johor during semester break,balik_kampung_bus,balik_kampung_bus,0.579,True,True
+what time does the library close,library,library,0.476,True,True
+where can i use computers on campus,computer_labs,cafeteria,0.404,False,False
+how to connect to campus wifi,wifi,wifi,0.902,True,True
+wifi kampus tak boleh connect,wifi,wifi,0.668,True,True
+where can i eat near the faculty,cafeteria,cafeteria,0.51,True,True
+kafe mana yang murah,cafeteria,cafeteria,0.406,False,True
+where can i pray on campus,surau,cafeteria,0.467,True,False
+surau ada kat mana,surau,surau,0.828,True,True
+how to register for courses,registration,registration,0.703,True,True
+what is the faculty phone number,contact,contact,0.681,True,True
+emel pejabat psm apa,contact,contact,0.807,True,True
+hey,greeting,greeting,0.827,True,True
+thanks a lot,thanks,thanks,0.913,True,True
+what is the weather in kuantan today,out_of_scope,bus_to_town,0.28,False,False
+recommend a good movie,out_of_scope,greeting,0.699,True,False
+how do i cook nasi lemak,out_of_scope,course_fee,0.135,False,False
+who won the football match last night,out_of_scope,lecturers,0.151,False,False
+what is the capital of france,out_of_scope,course_structure,0.217,False,False
+tolong buatkan assignment saya,out_of_scope,greeting,0.241,False,False
+berapa harga emas hari ini,out_of_scope,course_structure,0.209,False,False
+how to apply for a job at petronas,out_of_scope,bus_to_town,0.255,False,False
+can you write python code for sorting,out_of_scope,goodbye,0.125,False,False
+siapa perdana menteri malaysia,out_of_scope,dean,0.144,False,False
+how do i fix my motorbike,out_of_scope,academic_advisor,0.219,False,False
+bila konsert seterusnya,out_of_scope,academic_calendar,0.202,False,False
