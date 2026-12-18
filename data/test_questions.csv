@@ -1,0 +1,53 @@
+text,intent
+what courses does psm offer,programmes
+ada program master tak,programmes
+how many credit hours do i need to graduate,course_structure
+subjek apa yang kena ambil sem 1,course_structure
+when does semester start,academic_calendar
+bila exam akhir,academic_calendar
+how much is tuition per semester,course_fee
+yuran sem pertama berapa,course_fee
+who is the dean of PSM,dean
+siapa dekan PSM,dean
+is there anyone who teaches machine learning,lecturers
+nak jumpa pensyarah statistik,lecturers
+how do i find out who my PA is,academic_advisor
+siapa PA saya,academic_advisor
+is there a free bus inside campus,campus_shuttle
+bas kampus pergi mana je,campus_shuttle
+how to go to kuantan city by bus,bus_to_town
+nak ke bandar kuantan naik apa,bus_to_town
+bus to johor during semester break,balik_kampung_bus
+what time does the library close,library
+perpustakaan buka pukul berapa,library
+where can i use computers on campus,computer_labs
+makmal komputer kat mana,computer_labs
+how to connect to campus wifi,wifi
+wifi kampus tak boleh connect,wifi
+where can i eat near the faculty,cafeteria
+kafe mana yang murah,cafeteria
+where can i pray on campus,surau
+surau ada kat mana,surau
+how to register for courses,registration
+macam mana nak daftar subjek,registration
+what is the faculty phone number,contact
+emel pejabat psm apa,contact
+hey,greeting
+selamat pagi,greeting
+ok bye,goodbye
+jumpa lagi,goodbye
+thanks a lot,thanks
+ok thanks,thanks
+terima kasih banyak,thanks
+what is the weather in kuantan today,out_of_scope
+recommend a good movie,out_of_scope
+how do i cook nasi lemak,out_of_scope
+who won the football match last night,out_of_scope
+what is the capital of france,out_of_scope
+tolong buatkan assignment saya,out_of_scope
+berapa harga emas hari ini,out_of_scope
+how to apply for a job at petronas,out_of_scope
+can you write python code for sorting,out_of_scope
+siapa perdana menteri malaysia,out_of_scope
+how do i fix my motorbike,out_of_scope
+bila konsert seterusnya,out_of_scope

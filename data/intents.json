@@ -1,0 +1,638 @@
+{
+  "faculty_name": "Centre for Mathematical Sciences (PSM)",
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "hi",
+        "hello",
+        "hey there",
+        "good morning",
+        "good afternoon",
+        "good evening",
+        "assalamualaikum",
+        "hai",
+        "helo",
+        "selamat pagi",
+        "anyone there",
+        "hey bot",
+        "yo",
+        "hello, I am a new student",
+        "hi, can you help me",
+        "hai boleh tolong saya",
+        "salam"
+      ],
+      "responses": {
+        "en": [
+          "Hi! 👋 I'm the faculty assistant. Ask me about courses, fees, lecturers, the dean, or getting around campus.",
+          "Hello and welcome! What would you like to know about the faculty?"
+        ],
+        "ms": [
+          "Hai! 👋 Saya pembantu fakulti. Tanya saya tentang kursus, yuran, pensyarah, dekan atau cara bergerak di kampus.",
+          "Helo dan selamat datang! Apa yang anda ingin tahu tentang fakulti?"
+        ]
+      },
+      "use_documents": false
+    },
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "bye",
+        "goodbye",
+        "see you",
+        "see you later",
+        "that's all",
+        "i'm done",
+        "bye bye",
+        "jumpa lagi",
+        "selamat tinggal",
+        "ok bye",
+        "talk later",
+        "gotta go",
+        "catch you later",
+        "jumpa nanti",
+        "bye nanti jumpa"
+      ],
+      "responses": {
+        "en": [
+          "Goodbye, and all the best for your first semester! 🎓",
+          "See you! Come back anytime you have questions."
+        ],
+        "ms": [
+          "Selamat tinggal, semoga berjaya untuk semester pertama anda! 🎓",
+          "Jumpa lagi! Datang semula bila-bila masa jika ada soalan."
+        ]
+      },
+      "use_documents": false
+    },
+    {
+      "tag": "thanks",
+      "patterns": [
+        "thanks",
+        "thank you",
+        "thank you so much",
+        "terima kasih",
+        "tq",
+        "thx",
+        "appreciate it",
+        "that's helpful",
+        "great, thanks",
+        "nice, thank you",
+        "ok thanks",
+        "helpful info thanks",
+        "terima kasih banyak",
+        "ok terima kasih"
+      ],
+      "responses": {
+        "en": [
+          "You're welcome! 😊",
+          "Happy to help. Anything else?"
+        ],
+        "ms": [
+          "Sama-sama! 😊",
+          "Gembira dapat membantu. Ada apa-apa lagi?"
+        ]
+      },
+      "use_documents": false
+    },
+    {
+      "tag": "about_faculty",
+      "patterns": [
+        "tell me about psm",
+        "what is psm umpsa",
+        "background of the faculty",
+        "faculty overview",
+        "psm vision and mission",
+        "latar belakang psm",
+        "tentang pusat sains matematik",
+        "pengenalan fakulti",
+        "sejarah penubuhan psm",
+        "visi dan misi",
+        "info pasal fakulti",
+        "apa itu psm"
+      ],
+      "responses": {
+        "en": [
+          "The Centre for Mathematical Sciences (PSM) at Universiti Malaysia Pahang Al-Sultan Abdullah (UMPSA) focuses on applied mathematics, statistics, and data analytics, preparing graduates with strong analytical and computational problem-solving skills."
+        ],
+        "ms": [
+          "Pusat Sains Matematik (PSM) di Universiti Malaysia Pahang Al-Sultan Abdullah (UMPSA) memfokuskan kepada matematik gunaan, statistik dan analitik data untuk melahirkan graduan yang mahir dalam penyelesaian masalah analitikal dan pengkomputeran."
+        ]
+      },
+      "use_documents": true
+    },
+    {
+      "tag": "dean",
+      "patterns": [
+        "who is the dean",
+        "who is the dean of the faculty",
+        "tell me about the dean",
+        "dean name",
+        "how is the dean",
+        "dean background",
+        "siapa dekan",
+        "dekan fakulti",
+        "who leads the faculty",
+        "head of faculty",
+        "can I meet the dean",
+        "dean office location",
+        "deputy dean",
+        "siapa dekan pusat ini",
+        "nama dekan",
+        "di mana pejabat dekan",
+        "siapa timbalan dekan"
+      ],
+      "responses": {
+        "en": [
+          "The Dean of Centre for Mathematical Sciences (PSM) is **Assoc. Prof. Dr. Mohd Sham bin Mohamad** (sham@umpsa.edu.my).\n- **Deputy Dean (Academic & Student Affairs):** Dr. Norhafizah binti Md Sarif\n- **Deputy Dean (Research & Postgraduate Studies):** Assoc. Prof. Dr. Ku Muhammad Naim bin Ku Khalif\n- **Deputy Dean (Student Affairs & Alumni):** Dr. Sahimel Azwal bin Sulaiman"
+        ],
+        "ms": [
+          "Dekan Pusat Sains Matematik (PSM) ialah **Prof. Madya Dr. Mohd Sham bin Mohamad** (sham@umpsa.edu.my).\n- **Timbalan Dekan (Akademik & Hal Ehwal Pelajar):** Dr. Norhafizah binti Md Sarif\n- **Timbalan Dekan (Penyelidikan & Pengajian Siswazah):** Prof. Madya Dr. Ku Muhammad Naim bin Ku Khalif\n- **Timbalan Dekan (Hal Ehwal Pelajar & Alumni):** Dr. Sahimel Azwal bin Sulaiman"
+        ]
+      },
+      "use_documents": false
+    },
+    {
+      "tag": "programmes",
+      "patterns": [
+        "what degrees are available",
+        "courses offered by psm",
+        "undergraduate programmes",
+        "postgraduate degrees",
+        "list of majors",
+        "is there a data analytics degree",
+        "program yang ditawarkan",
+        "senarai kursus pengajian",
+        "ijazah sarjana muda",
+        "pengajian siswazah",
+        "ada course apa je",
+        "jurusan kat psm"
+      ],
+      "responses": {
+        "en": [
+          "Programmes offered at PSM, UMPSA:\n* **Bachelor of Applied Science in Data Analytics with Honours (2U2I)** — 3.5 years (2.5 years at UMPSA and 1 year in industry for Work-Based Learning).\n* **Bachelor of Applied Science in Data Analytics with Honours (Dual Degree)** — 4 years (first 2 years at UMPSA and final 2 years at Hebei University, China (HBU)).\n* **Master of Science (Industrial Mathematics) by Mixed-Mode** — 1.5-2 years (combines coursework and a research dissertation in applied and industrial mathematics)."
+        ],
+        "ms": [
+          "Program yang ditawarkan di PSM, UMPSA:\n* **Sarjana Muda Sains Gunaan Analitik Data dengan Kepujian (2U2I)** — 3.5 tahun (2.5 tahun di UMPSA dan 1 tahun di industri untuk Pembelajaran Berasaskan Kerja).\n* **Sarjana Muda Sains Gunaan Analitik Data dengan Kepujian (Dwi-Ijazah)** — 4 tahun (dua tahun pertama di UMPSA dan 2 tahun akhir di Hebei University, China (HBU)).\n* **Sarjana Sains (Matematik Industri) secara Mod Campuran** — 1.5-2 tahun (menggabungkan kerja kursus dan disertasi penyelidikan dalam bidang matematik gunaan dan industri)."
+        ]
+      },
+      "use_documents": true
+    },
+    {
+      "tag": "course_structure",
+      "patterns": [
+        "course structure",
+        "what subjects will I take",
+        "subjects in year 1",
+        "first year subjects",
+        "how many credit hours",
+        "total credits to graduate",
+        "what is the curriculum",
+        "study plan",
+        "struktur kursus",
+        "subjek tahun satu",
+        "how many semesters",
+        "is there internship",
+        "when is industrial training",
+        "core and elective subjects",
+        "final year project",
+        "berapa jam kredit untuk bergraduat",
+        "subjek apa semester satu",
+        "bila latihan industri",
+        "berapa lama pengajian"
+      ],
+      "responses": {
+        "en": [
+          "The Bachelor of Applied Science (Hons.) Data Analytics (BSD) takes **3.5 years (7 semesters)** and requires **120 credit hours** (18 University, 15 Faculty, 78 Program Core, 9 Elective):\n- **Year 1:** Intro to Data Science, Applied Calculus, Applied Statistics, Linear Algebra, Discrete Math, Programming, Storytelling & Data Visualization\n- **Year 2:** Data Wrangling, Data Warehousing, Database Systems, Data Structures & Algorithms, Multivariate Analysis, Mathematical Statistics\n- **Year 3:** Machine Learning, Intro to AI, Time Series Analysis, Statistical Modelling, Electives I–III, Data Science Project I & II\n- **Year 4 (Sem 7):** Industrial Training (12 credits)"
+        ],
+        "ms": [
+          "Sarjana Muda Sains Gunaan (Kepujian) Analitik Data (BSD) mengambil masa **3.5 tahun (7 semester)** dan memerlukan **120 jam kredit** (18 Universiti, 15 Fakulti, 78 Teras Program, 9 Elektif):\n- **Tahun 1:** Pengenalan Sains Data, Kalkulus Gunaan, Statistik Gunaan, Algebra Linear, Matematik Diskret, Pengaturcaraan, Visualisasi Data\n- **Tahun 2:** Data Wrangling, Data Warehousing, Sistem Pangkalan Data, Struktur Data & Algoritma, Analisis Multivariat, Statistik Matematik\n- **Tahun 3:** Pembelajaran Mesin (ML), Pengenalan AI, Analisis Siri Masa, Pemodelan Statistik, Elektif I–III, Projek Sains Data I & II\n- **Tahun 4 (Sem 7):** Latihan Industri (12 kredit)"
+        ]
+      },
+      "use_documents": true
+    },
+    {
+      "tag": "academic_calendar",
+      "patterns": [
+        "when is the final exam",
+        "exam date sem 1",
+        "academic calendar",
+        "when does semester 1 start",
+        "mid semester break",
+        "study week",
+        "when is orientation week",
+        "semester 2 dates",
+        "tarikh peperiksaan akhir",
+        "kalendar akademik",
+        "bila cuti pertengahan semester",
+        "bila semester 1 bermula",
+        "minggu ulangkaji"
+      ],
+      "responses": {
+        "en": [
+          "For Session 2026/2027 (Bachelor Degree):\n- **Orientation & Registration:** 19 – 23 Sep 2026\n- **Sem 1 Lectures:** 28 Sep – 13 Nov 2026 & 23 Nov 2026 – 8 Jan 2027 (Mid-Sem Break: 14 – 22 Nov 2026)\n- **Study Week:** 9 – 17 Jan 2027\n- **Sem 1 Final Examinations:** **18 Jan – 3 Feb 2027** (no exam on 22 Jan for Thaipusam)\n- **Sem 2 Lectures:** 22 Feb – 4 Jun 2027 | **Exams:** 14 – 29 Jun 2027"
+        ],
+        "ms": [
+          "Bagi Sesi 2026/2027 (Ijazah Sarjana Muda):\n- **Pendaftaran & Minggu Suai Kenal:** 19 – 23 Sep 2026\n- **Kuliah Sem 1:** 28 Sep – 13 Nov 2026 & 23 Nov 2026 – 8 Jan 2027 (Cuti Pertengahan Sem: 14 – 22 Nov 2026)\n- **Minggu Ulangkaji:** 9 – 17 Jan 2027\n- **Peperiksaan Akhir Sem 1:** **18 Jan – 3 Feb 2027** (tiada peperiksaan pada 22 Jan sempena Thaipusam)\n- **Kuliah Sem 2:** 22 Feb – 4 Jun 2027 | **Peperiksaan:** 14 – 29 Jun 2027"
+        ]
+      },
+      "use_documents": true
+    },
+    {
+      "tag": "course_fee",
+      "patterns": [
+        "how much is the fee",
+        "course fee",
+        "tuition fee",
+        "fees per semester",
+        "how much do I need to pay",
+        "yuran pengajian",
+        "berapa yuran",
+        "fee for international students",
+        "fee for local students",
+        "payment method for fees",
+        "how expensive is the programme",
+        "berapa yuran satu semester",
+        "yuran pelajar tempatan",
+        "boleh bayar yuran ansuran ke",
+        "ada biasiswa tak"
+      ],
+      "responses": {
+        "en": [
+          "For Bachelor of Applied Science (Hons.) Data Analytics (BSD):\n- **Semester 1 Total:** **RM2,205** (with hostel) or **RM1,555** (without hostel) — includes RM600 one-time admission fee + RM955 tuition & misc. fees.\n- **Semesters 2–5:** **RM1,605/sem** (with hostel) or **RM955/sem** (without hostel).\n- **Semesters 6–7 (Industrial Training):** **RM855/sem**.\n\n*Note on Hostel & ADAB Points:* Year 1 students (Sem 1–2) are placed in Kolej Kediaman, while hostel renewal from Year 2 onwards (Sem 3+) is competitive based on your **ADAB Points**. Students staying off-campus pay **RM955/sem** instead of RM1,605/sem."
+        ],
+        "ms": [
+          "Bagi Sarjana Muda Sains Gunaan (Kepujian) Analitik Data (BSD):\n- **Jumlah Semester 1:** **RM2,205** (dengan asrama) atau **RM1,555** (tanpa asrama) — termasuk RM600 yuran kemasukan sekali sahaja + RM955 yuran pengajian & pelbagai.\n- **Semester 2–5:** **RM1,605/sem** (dengan asrama) atau **RM955/sem** (tanpa asrama).\n- **Semester 6–7 (Latihan Industri):** **RM855/sem**.\n\n*Nota Asrama & Mata ADAB:* Pelajar Tahun 1 (Sem 1–2) ditempatkan di Kolej Kediaman, manakala permohonan asrama bagi Tahun 2 ke atas (Sem 3+) bergantung kepada kutipan **Mata ADAB**. Pelajar yang tinggal di luar kampus hanya membayar **RM955/sem**."
+        ]
+      },
+      "use_documents": true
+    },
+    {
+      "tag": "lecturers",
+      "patterns": [
+        "who are the lecturers",
+        "list of lecturers",
+        "lecturers in the faculty",
+        "who teaches machine learning",
+        "which lecturer is expert in data mining",
+        "lecturer contact",
+        "pensyarah fakulti",
+        "senarai pensyarah",
+        "lecturer email",
+        "find a lecturer",
+        "who is Dr",
+        "lecturer office room",
+        "staff directory",
+        "who teaches artificial intelligence",
+        "siapa pensyarah yang ajar machine learning",
+        "emel pensyarah",
+        "bilik pensyarah di mana",
+        "pensyarah pakar statistik"
+      ],
+      "responses": {
+        "en": [
+          "Here are the lecturers I know about:"
+        ],
+        "ms": [
+          "Berikut ialah pensyarah yang saya tahu:"
+        ]
+      },
+      "use_documents": false
+    },
+    {
+      "tag": "academic_advisor",
+      "patterns": [
+        "who is my academic advisor",
+        "academic advisor",
+        "how to find my advisor",
+        "penasihat akademik",
+        "siapa PA saya",
+        "who is my PA",
+        "how do I contact my advisor",
+        "change academic advisor",
+        "what does an academic advisor do",
+        "mentor for new students",
+        "advisor assignment",
+        "when will I get my advisor",
+        "macam mana nak tahu PA saya",
+        "cara hubungi penasihat akademik",
+        "boleh tukar PA ke",
+        "apa tugas penasihat akademik"
+      ],
+      "responses": {
+        "en": [
+          "Every student is assigned an Academic Advisor (PA) in their first semester. Check your assigned advisor in the UMPSA Student Portal (e-Community). Your PA helps with course registration, academic guidance, and study plans. Ask me 'who are the lecturers' to view their emails."
+        ],
+        "ms": [
+          "Setiap pelajar diberikan Penasihat Akademik (PA) pada semester pertama. Semak nama PA anda di Portal Pelajar UMPSA (e-Community). PA membantu pendaftaran kursus, bimbingan akademik dan pelan pengajian. Tanya 'siapa pensyarah di fakulti' untuk melihat e-mel mereka."
+        ]
+      },
+      "use_documents": false
+    },
+    {
+      "tag": "campus_shuttle",
+      "patterns": [
+        "campus shuttle",
+        "shuttle bus schedule",
+        "is there a shuttle bus",
+        "bus inside campus",
+        "bus from hostel to class",
+        "residen pelajar bus",
+        "shuttle hotline",
+        "paya besar shuttle",
+        "jadual bas shuttle",
+        "bas dalam kampus",
+        "bas dari residen pelajar",
+        "bas ke hentian bas kampus"
+      ],
+      "responses": {
+        "en": [
+          "**UMPSA Paya Besar Campus Shuttle (Sem 1 2026/2027)**\n* **Mon – Thu:**\n  * **To Bus Stop (Hentian Bas):** 7:15–7:25, 9:15–9:25, 12:45–12:55 (from Residen Pelajar 2 – 4)\n  * **To Hostels (RP 2 – 4):** 12:00–12:15, 14:00–14:15, 16:00–16:15, 18:00–18:15 (from Hentian Bas)\n* **Friday:**\n  * **To Bus Stop / Mosque:** 7:15–7:25, 9:15–9:25 (from RP 2–4); 12:30–12:45 (from RP 4 to Hentian Bas / Masjid)\n  * **To Hostels (RP 2 – 4):** 12:00–12:15, 16:00–16:15, 18:00–18:15 (from Hentian Bas); 14:00–14:15 (from Hentian Bas / Masjid)\n* **Shuttle Hotline:** En. Sharel B. Sharif (09-431 5044)"
+        ],
+        "ms": [
+          "**Jadual Shuttle Bas Kampus Paya Besar (Sem 1 2026/2027)**\n* **Isnin – Khamis:**\n  * **Ke Hentian Bas:** 7:15–7:25, 9:15–9:25, 12:45–12:55 (dari Residen Pelajar 2 – 4)\n  * **Ke Residen Pelajar (RP 2 – 4):** 12:00–12:15, 14:00–14:15, 16:00–16:15, 18:00–18:15 (dari Hentian Bas)\n* **Jumaat:**\n  * **Ke Hentian Bas / Masjid:** 7:15–7:25, 9:15–9:25 (dari RP 2–4); 12:30–12:45 (dari RP 4 ke Hentian Bas / Masjid)\n  * **Ke Residen Pelajar (RP 2 – 4):** 12:00–12:15, 16:00–16:15, 18:00–18:15 (dari Hentian Bas); 14:00–14:15 (dari Hentian Bas / Masjid)\n* **Hotline Shuttle:** En. Sharel B. Sharif (09-431 5044)"
+        ]
+    },
+    "use_documents": false
+    },
+    {
+      "tag": "bus_to_town",
+      "patterns": [
+        "how to take bus to town",
+        "bus to the mall",
+        "bus to kuantan",
+        "how to go kuantan by pink bus",
+        "pink bus",
+        "bas my kuantan",
+        "bas my c10",
+        "c10 bus",
+        "how to take bus from ump to kuantan",
+        "how to take bus from ump to taman tas",
+        "bus from ump to taman tas",
+        "how to go to taman tas by bus",
+        "how to go out of campus",
+        "how to get to the city",
+        "what time is the last bus to town",
+        "grab or taxi",
+        "where to wait for c10 bus to kuantan",
+        "where to wait for bus to kuantan",
+        "where to wait for bus to town",
+        "where to wait for pink bus",
+        "kk3 bus stop",
+        "kk4 bus stop",
+        "tunggu bas c10 kat mana",
+        "tunggu bas ke kuantan kat mana",
+        "bas ke bandar",
+        "bas ke kuantan dari ump",
+        "bas dari ump ke taman tas",
+        "macam mana nak naik bas ke bandar",
+        "macam mana nak naik bas dari ump ke kuantan",
+        "macam mana nak naik bas dari ump ke taman tas",
+        "pukul berapa bas terakhir ke kuantan"
+      ],
+      "responses": {
+        "en": [
+          "**BAS.MY Kuantan — C10 (Gambang ↔ Hentian Bandar)**\n*Stops include **UMP**, **Kediaman UMP**, and **Taman Tas** on the way to **Hentian Bandar (Kuantan)** (approx. every 40–60 min).*\n* **Where to wait:** Wait **in front of the KK3 bus stop** or **at KK4**.\n* **Gambang → Hentian Bandar (Kuantan):**\n  * **Mon – Fri:** 06:00 – 20:40 (last bus 20:40)\n  * **Sat – Sun:** 06:00 – 22:40 (last bus 22:40)\n* **Hentian Bandar → Gambang:**\n  * **Mon – Sun:** 06:00 – 22:40\n* **Contact / App:** 09-2220773 · App: **JustNaik** · TikTok/FB: **@bas.my.kuantan**\n* **Other options:** Book **Grab** to Kuantan town."
+        ],
+        "ms": [
+          "**BAS.MY Kuantan — C10 (Gambang ↔ Hentian Bandar)**\n*Laluan berhenti di **UMP**, **Kediaman UMP**, dan **Taman Tas** menuju ke **Hentian Bandar (Kuantan)** (setiap ~40–60 minit).*\n* **Tempat menunggu:** Tunggu **di hadapan hentian bas KK3** atau **di KK4**.\n* **Gambang → Hentian Bandar (Kuantan):**\n  * **Isnin – Jumaat:** 06:00 – 20:40 (bas terakhir 20:40)\n  * **Sabtu – Ahad:** 06:00 – 22:40 (bas terakhir 22:40)\n* **Hentian Bandar → Gambang:**\n  * **Isnin – Ahad:** 06:00 – 22:40\n* **Hubungi / Aplikasi:** 09-2220773 · App: **JustNaik** · TikTok/FB: **@bas.my.kuantan**\n* **Pilihan lain:** Tempah **Grab** ke bandar Kuantan."
+        ]
+      },
+      "use_documents": false
+    },
+
+   {
+      "tag": "balik_kampung_bus",
+      "patterns": [
+        "how to go home by bus",
+        "where to wait for express bus",
+        "interstate bus pickup point",
+        "nak balik kampung naik bas kat mana",
+        "tempat tunggu bas ekspres",
+        "bas balik kampung ambil di mana",
+
+        "how to go back johor by bus",
+        "how johorean back home by bus",
+        "where to wait bus for johor",
+        "bus from ump to johor bahru",
+        "sanwa express bus stop",
+        "where to take sanwa express",
+        "la holidays bus stop for johor",
+        "bas balik johor naik mana",
+        "sanwa express tunggu kat mana",
+        "la holidays tunggu kat mana",
+
+        "bus to kl from ump",
+        "bus to kuala lumpur",
+        "bus to tbs from ump",
+        "bus to melaka",
+        "bus to negeri sembilan",
+        "bus to seremban",
+        "bus to perak",
+        "bus to ipoh",
+        "bus to penang",
+        "bus to pulau pinang",
+        "bus to perlis",
+        "bus to terengganu",
+        "bus to kelantan",
+        "bus to kedah",
+        "bas ke kl naik kat mana",
+        "bas ke melaka naik kat mana",
+        "bas ke penang naik kat mana",
+        "bas ke perak naik kat mana",
+        "bas ke terengganu naik kat mana",
+        "bas ke perlis naik kat mana",
+        "bas ke negeri sembilan naik kat mana",
+
+        "caltex gambang bus stop",
+        "bus stop in front of library",
+        "bus stop opposite library"
+      ],
+      "responses": {
+        "en": [
+          "**Express Bus Pickup Points (Going Home / Interstate)**\nWhere you wait depends on your destination and bus operator:\n* **Johor — Sanwa Express:** Wait at **Caltex Gambang**.\n* **Johor — LA Holidays:** Wait at the **bus stop in front of the library**.\n* **Other states (KL, Melaka, Negeri Sembilan, Perak, Penang, Perlis, Terengganu, etc.):** Wait at the **bus stop opposite the library**.\n\n*Tip: Always double-check the exact boarding point printed on your ticket (e.g., BusOnlineTicket / RedBus) before heading out.*"
+        ],
+        "ms": [
+          "**Lokasi Naik Bas Ekspres (Balik Kampung / Luar Negeri)**\nTempat menunggu bas bergantung pada destinasi dan syarikat bas anda:\n* **Johor — Sanwa Express:** Tunggu di **Caltex Gambang**.\n* **Johor — LA Holidays:** Tunggu di **hentian bas di hadapan perpustakaan**.\n* **Negeri lain (KL, Melaka, Negeri Sembilan, Perak, Pulau Pinang, Perlis, Terengganu, dll.):** Tunggu di **hentian bas seberang perpustakaan**.\n\n*Tip: Sentiasa semak lokasi menaiki bas yang tepat pada tiket anda (cth. BusOnlineTicket / RedBus) sebelum bertolak.*"
+        ]
+      },
+    "use_documents": false
+    },
+
+    {
+      "tag": "library",
+      "patterns": [
+        "where is the library",
+        "library location",
+        "library opening hours",
+        "when is the library open",
+        "library operating hours",
+        "where can I study",
+        "perpustakaan",
+        "perpustakaan kat mana",
+        "perpustakaan buka pukul berapa",
+        "waktu operasi perpustakaan",
+        "di mana perpustakaan"
+      ],
+      "responses": {
+        "en": [
+          "**UMPSA Library (Perpustakaan)**\n* **Location:** Beside Kompleks Sukan Universiti (KSU).\n* **During Semester:** Mon–Fri 08:00–18:00 · Sat–Sun Closed\n* **Study & Exam Week:** Mon–Fri 08:00–22:00 · Sat Closed · Sun 09:00–16:00\n* **Semester Break:** Mon–Thu 08:00–17:00 · Fri 08:00–12:15 & 14:45–17:00 · Sat–Sun Closed"
+        ],
+        "ms": [
+          "**Perpustakaan UMPSA (Library)**\n* **Lokasi:** Di sebelah Kompleks Sukan Universiti (KSU).\n* **Sepanjang Semester:** Isn–Jum 08:00–18:00 · Sab–Ahd Tutup\n* **Minggu Ulangkaji & Peperiksaan:** Isn–Jum 08:00–22:00 · Sab Tutup · Ahd 09:00–16:00\n* **Cuti Semester:** Isn–Kha 08:00–17:00 · Jum 08:00–12:15 & 14:45–17:00 · Sab–Ahd Tutup"
+        ]
+      },
+      "use_documents": false
+    },
+    {
+      "tag": "computer_labs",
+      "patterns": [
+        "where are the computer labs",
+        "computer lab location",
+        "computer labs",
+        "lab opening hours",
+        "where is mbk",
+        "mbk 01",
+        "mbk 02",
+        "mbk 03",
+        "makmal komputer",
+        "makmal komputer kat mana",
+        "di mana makmal komputer"
+      ],
+      "responses": {
+        "en": [
+          "**Computer Labs:** Located behind **Block Z**. There are 3 labs: **MBK 01**, **MBK 02**, and **MBK 03**."
+        ],
+        "ms": [
+          "**Makmal Komputer:** Terletak di belakang **Blok Z**. Terdapat 3 makmal: **MBK 01**, **MBK 02**, dan **MBK 03**."
+        ]
+      },
+      "use_documents": false
+    },
+    {
+      "tag": "wifi",
+      "patterns": [
+        "is there wifi",
+        "how to connect to wifi",
+        "campus wifi",
+        "wifi password",
+        "eduroam",
+        "myumpsa wifi",
+        "macam mana nak sambung wifi",
+        "cara sambung wifi"
+      ],
+      "responses": {
+        "en": [
+          "**Campus Wi-Fi:** Connect to **MyUMPSA** or **eduroam** using your **student ID** and **password**."
+        ],
+        "ms": [
+          "**Wi-Fi Kampus:** Sambung ke **MyUMPSA** atau **eduroam** menggunakan **ID pelajar** dan **kata laluan** anda."
+        ]
+      },
+      "use_documents": false
+    },
+    {
+      "tag": "cafeteria",
+      "patterns": [
+        "cafeteria near faculty",
+        "where to eat",
+        "where is the cafe",
+        "food on campus",
+        "kafeteria",
+        "kafe kat mana",
+        "nak makan kat mana",
+        "tempat makan"
+      ],
+      "responses": {
+        "en": [
+          "**Cafeteria:** Located at **Payung Putih** and **below KK4**."
+        ],
+        "ms": [
+          "**Kafeteria:** Terletak di **Payung Putih** dan **bawah KK4**."
+        ]
+      },
+      "use_documents": false
+    },
+    {
+      "tag": "surau",
+      "patterns": [
+        "prayer room",
+        "where is the surau",
+        "surau",
+        "di mana surau",
+        "surau kat mana",
+        "tempat solat"
+      ],
+      "responses": {
+        "en": [
+          "**Surau:** Located in front of **KK1**."
+        ],
+        "ms": [
+          "**Surau:** Terletak di hadapan **KK1**."
+        ]
+      },
+      "use_documents": false
+    },
+    {
+      "tag": "registration",
+      "patterns": [
+        "how to register courses",
+        "course registration",
+        "when is registration week",
+        "pendaftaran kursus",
+        "how to add or drop subjects",
+        "add drop",
+        "student portal",
+        "how to login student portal",
+        "orientation week",
+        "minggu suai kenal",
+        "student id card",
+        "matric card",
+        "what to bring on registration day",
+        "bila minggu pendaftaran",
+        "macam mana nak daftar subjek",
+        "nak bawa apa hari pendaftaran",
+        "tambah gugur subjek"
+      ],
+      "responses": {
+        "en": [
+          "For Session 2026/2027:\n- **New Bachelor Degree Registration:** 19 Sep 2026 (Orientation: 19 – 23 Sep 2026)\n- **Online Course Registration (Senior & Diploma):** 26 Sep 2026 via the UMPSA Student Portal (e-Community)\n- **Direct Entry (Sem 2):** 19 Feb 2027 (Orientation: 19 – 20 Feb 2027)"
+        ],
+        "ms": [
+          "Bagi Sesi 2026/2027:\n- **Pendaftaran Pelajar Baharu Ijazah Sarjana Muda:** 19 Sep 2026 (Minggu Suai Kenal: 19 – 23 Sep 2026)\n- **Pendaftaran Kursus Dalam Talian (Pelajar Senior & Diploma):** 26 Sep 2026 melalui Portal Pelajar UMPSA (e-Community)\n- **Kemasukan Terus (Sem 2):** 19 Feb 2027 (Minggu Suai Kenal: 19 – 20 Feb 2027)"
+        ]
+      },
+      "use_documents": true
+    },
+    {
+      "tag": "contact",
+      "patterns": [
+        "faculty contact",
+        "faculty phone number",
+        "faculty email",
+        "how to reach psm office",
+        "psm email address",
+        "where is the general office",
+        "faculty phone number",
+        "office hotline",
+        "alamat emel fakulti",
+        "cara hubungi pejabat psm",
+        "lokasi pejabat pentadbiran",
+        "no tel pejabat",
+        "mana office psm",
+        "contact details",
+        "call fakulti"
+      ],
+      "responses": {
+        "en": [
+          "Centre for Mathematical Sciences (PSM), UMPSA Gambang Campus:\n- **Phone:** +609-431 5049\n- **Website:** psm.umpsa.edu.my\n- **Social Media:** @psmumpsa (Instagram / TikTok / Facebook)"
+        ],
+        "ms": [
+          "Pusat Sains Matematik (PSM), UMPSA Kampus Gambang:\n- **Telefon:** +609-431 5049\n- **Laman Web:** psm.umpsa.edu.my\n- **Media Sosial:** @psmumpsa (Instagram / TikTok / Facebook)"
+        ]
+      },
+      "use_documents": false
+    }
+  ],
+  "_how_to_edit": "responses.en / responses.ms hold the written answers. Topics with use_documents=true are answered from the PDFs in data/documents/ first; if the PDFs don't cover the question, the written answer is used. Any answer still containing [EDIT] is also looked up in the PDFs."
+}

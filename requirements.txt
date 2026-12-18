@@ -1,0 +1,7 @@
+streamlit>=1.40
+scikit-learn>=1.4
+pandas>=2.0
+numpy>=1.26
+matplotlib>=3.8
+google-genai>=1.30
+pypdf>=5.0
